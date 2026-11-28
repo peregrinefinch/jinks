@@ -17,4 +17,4 @@ arglet = ">= 1.0.0 and < 2.0.0"
 [dev-dependencies]
 pooka_httpc = ">= 1.0.0 and < 2.0.0"
 pooka_http = ">= 1.0.0 and < 2.0.0"
-poke = { git = "https://github.com/peregrinefinch/poke.git", rev = "91ef891395ed3308d820bfa22e3b2dba4c39ecc5" }
+poke = ">= 1.1.0 and < 2.0.0"
