@@ -11,6 +11,18 @@ preview changes as you write, and publish the generated files anywhere.
 
 [Website](https://peregrinefinch.github.io/jinks-website/) · [Installation and docs](https://peregrinefinch.github.io/jinks-website/docs/)
 
+## Installation
+
+To use Jinks as a Pooka dependency:
+
+```sh
+pooka add jinks
+```
+
+For the standalone command, see the [installation guide](https://peregrinefinch.github.io/jinks-website/docs/).
+
+## Usage
+
 With Jinks installed:
 
 ```sh
