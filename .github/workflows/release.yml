@@ -24,7 +24,7 @@ jobs:
           otp-version: "29"
       - uses: peregrinefinch/setup-pooka@v1
         with:
-          pooka-version: "0.3.3"
+          pooka-version: ">=0.3.2"
       - run: pooka test --compact
       - run: pooka export escript
       - name: Smoke-test the escript
