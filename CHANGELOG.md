@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.2.0 - 2026-12-20
 
 - Skip replacing byte-identical output and list existing files while checking the publication boundary.
 
